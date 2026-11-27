@@ -1,13 +1,12 @@
-# Olá! 👋 Meu nome é André da Silva
+# Olá! Meu nome é André da Silva
 
 ---
 
 ### Sobre mim
 
-* 📚 Atualmente, estou focado em aprimorar minhas habilidades em desenvolvimento web utilizando Node.js (backend) e Angular (frontend) e sistemas embarcados com foco nos microcontroladores Arduíno e Raspberry pi pico w.
-* 🎯 Meu objetivo é encontrar uma oportunidade para iniciar minha carreira como desenvolvedor júnior em ambas áreas mencionadas acima e aplicar o conhecimento que estou adquirindo.
-* 💻 Estou buscando projetos para colaborar e ganhar experiência prática.
-* 💬 Como me encontrar: andrecaldas753@gmail.com
+- Atuo na área de **Suporte Técnico em TI e Infraestrutura**, com experiência em atendimento ao usuário, manutenção de hardware e software, diagnóstico de redes e boas práticas baseadas em **ITIL 4**.
+- Graduando em **Ciência e Tecnologia** (UFBA) e Formado em **Técnico em Informática** (IFBA), com foco contínuo em desenvolvimento web full-stack (**Node.js**, **TypeScript**, **Angular** e **PostgreSQL**) e sistemas embarcados (**C/C++**).
+- Busco integrar a visão prática de operação e resolução de problemas do suporte técnico ao desenvolvimento de aplicações e soluções eficientes, estando aberto a colaborações em projetos e oportunidades na área de tecnologia.
 
 ---
 
@@ -31,7 +30,4 @@
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andr%C3%A9-silva-748a38302/) 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andrecaldas753@gmail.com) 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/andrxv_)
-
----
-
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/andresilva_00)
